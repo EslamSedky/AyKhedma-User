@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/colorAppWhite"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/view_margin_top">
+
+    <LinearLayout
+        android:id="@+id/locationsLL"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/view_margin_right_or_left"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="@dimen/view_margin_right_or_left"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/noLocationsLbl"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="@dimen/view_margin_top"
+            android:fontFamily="@font/font_bold"
+            android:text="@string/no_locations_available"
+            android:textAlignment="center"
+            android:textColor="@color/colorAppGreen"
+            android:textSize="18sp"
+            android:visibility="gone" />
+
+        <Spinner
+            android:id="@+id/locationS"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/view_vertical_size"
+            android:layout_marginTop="@dimen/view_margin_top"
+            android:background="@drawable/view_shape_grey" />
+
+    </LinearLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/searchButton"
+        android:layout_width="@dimen/view_horizontal_size"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/view_shape_gray_all"
+        android:fontFamily="@font/font_semibold"
+        android:text="@string/search"
+        android:textColor="@color/colorAppWhite"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/locationsLL" />
+
+
+    <ProgressBar
+        android:id="@+id/indicatorPB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

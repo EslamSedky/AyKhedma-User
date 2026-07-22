@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/centerGL"
+        android:layout_width="1dp"
+        android:layout_height="match_parent"
+        app:layout_constraintGuide_percent="0.5"
+        android:orientation="vertical"/>
+
+
+    <RelativeLayout
+        android:visibility="gone"
+        android:id="@+id/myOrdersRelativeLayout"
+        android:layout_width="144dp"
+        android:layout_height="156dp"
+        android:layout_marginStart="@dimen/view_margin_right_or_left"
+        android:layout_marginEnd="12dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/view_shape_grey"
+        app:layout_constraintEnd_toStartOf="@id/centerGL"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+        <ImageView
+            android:id="@+id/my_orders"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="28dp"
+            android:background="@color/colorAppWhite"
+            android:contentDescription="@string/my_orders"
+            android:src="@drawable/ic_my_orders" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="33dp"
+            android:layout_below="@+id/my_orders"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="11dp"
+            android:layout_marginBottom="28dp"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/my_orders"
+            android:textColor="@color/colorAppDark"
+            android:textSize="18sp" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/shippingDataRelativeLayout"
+        android:layout_width="144dp"
+        android:layout_height="156dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="@dimen/view_margin_right_or_left"
+        android:layout_marginStart="@dimen/view_margin_right_or_left"
+        android:background="@drawable/view_shape_grey"
+        app:layout_constraintEnd_toStartOf="@id/centerGL"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+
+        <ImageView
+            android:id="@+id/information"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="28dp"
+            android:background="@color/colorAppWhite"
+            android:contentDescription="@string/shipping_data"
+            android:src="@drawable/ic_information" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="33dp"
+            android:layout_below="@+id/information"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="11dp"
+            android:layout_marginBottom="28dp"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/shipping_data"
+            android:textColor="@color/colorAppDark"
+            android:textSize="18sp" />
+
+    </RelativeLayout>
+
+
+    <RelativeLayout
+        android:visibility="gone"
+        android:id="@+id/myCardRelativeLayout"
+        android:layout_width="144dp"
+        android:layout_height="156dp"
+        android:layout_marginStart="@dimen/view_margin_right_or_left"
+        android:layout_marginEnd="12dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/view_shape_grey"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/myOrdersRelativeLayout"
+        app:layout_constraintEnd_toStartOf="@id/centerGL">
+
+
+        <ImageView
+            android:id="@+id/my_credit_card"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="28dp"
+            android:background="@color/colorAppWhite"
+            android:contentDescription="@string/my_card"
+            android:src="@drawable/ic_my_credit_card" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="33dp"
+            android:layout_below="@+id/my_credit_card"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="11dp"
+            android:layout_marginBottom="28dp"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/my_card"
+            android:textColor="@color/colorAppDark"
+            android:textSize="18sp" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/casesRelativeLayout"
+        android:layout_width="144dp"
+        android:layout_height="156dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="@dimen/view_margin_right_or_left"
+        android:layout_marginEnd="@dimen/view_margin_right_or_left"
+        android:background="@drawable/view_shape_grey"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/centerGL"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+        <ImageView
+            android:id="@+id/my_cases"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="28dp"
+            android:background="@color/colorAppWhite"
+            android:contentDescription="@string/cases"
+            android:src="@drawable/ic_my_cases" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="33dp"
+            android:layout_below="@+id/my_cases"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="11dp"
+            android:layout_marginBottom="28dp"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/cases"
+            android:textColor="@color/colorAppDark"
+            android:textSize="18sp" />
+
+    </RelativeLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

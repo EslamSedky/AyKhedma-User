@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#16a753</color>
+    <color name="colorPrimaryDark">#0B803C</color>
+    <color name="colorAccent">#D84861</color>
+
+
+
+
+    <color name="colorAppOffGrey">#CCCCCC</color>
+    <color name="colorAppOffDark">#353535</color>
+    <color name="colorAppYellow">#FFEB3B</color>
+    <color name="colorAppDark">#212121</color>
+    <color name="colorAppGrey">#999999</color>
+    <color name="colorAppOffWhite">#EEEEEE</color>
+    <color name="colorAppWhite">#ffffff</color>
+    <color name="colorAppGreen">#16a753</color>
+    <color name="colorAppPink">#D84861</color>
+    <color name="colorAppRed">#DF1800</color>
+
+
+
+    <drawable name="button_pressed">#8c8c8c</drawable>
+    <drawable name="button_unpressed">#fff</drawable>
+
+
+</resources>

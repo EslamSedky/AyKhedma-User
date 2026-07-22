@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/view_shape_grey"
+    android:layout_marginTop="2dp"
+    android:layout_marginBottom="12dp"
+    android:paddingBottom="8dp"
+    android:layout_marginStart="@dimen/view_margin_right_or_left"
+    android:layout_marginEnd="@dimen/view_margin_right_or_left">
+
+    <ImageView
+        android:contentDescription="@string/change"
+        android:id="@+id/selectIV"
+        android:layout_width="@dimen/image_button_width_or_height"
+        android:layout_height="@dimen/image_button_width_or_height"
+        android:layout_marginStart="16dp"
+        android:background="@color/colorAppWhite"
+        android:src="@drawable/ic_unpicked_dim"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:visibility="gone"
+        android:id="@+id/outOfZoneTV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="9dp"
+        android:fontFamily="@font/font_regular"
+        android:text="@string/out_of_zone"
+        android:textColor="@color/colorAppRed"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/details"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+
+    <ImageButton
+        android:id="@+id/deleteIB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:background="@drawable/view_shape_grey_all_2_radius"
+        android:contentDescription="@string/delete"
+        android:src="@drawable/ic_delete_white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/details"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="10dp"
+        android:layout_marginTop="10dp"
+        android:text="@string/address4"
+        android:textColor="@color/colorAppGrey"
+        android:textSize="14sp"
+        android:fontFamily="@font/font_regular"
+        app:layout_constraintEnd_toStartOf="@id/deleteIB"
+        app:layout_constraintStart_toEndOf="@id/selectIV"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

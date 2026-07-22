@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    tools:context="com.aykhedma.view.tickets.AddTicketActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/addNewCasePageToolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@android:color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageButton
+                android:id="@+id/backIB"
+                android:layout_width="@dimen/image_button_width_or_height"
+                android:layout_height="@dimen/image_button_width_or_height"
+                android:background="@color/colorAppWhite"
+                android:contentDescription="@string/back_green"
+                android:src="@drawable/ic_back_green"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:fontFamily="@font/font_bold"
+                android:text="@string/report_a_problem"
+                android:textColor="@color/colorAppGreen"
+                android:textSize="18sp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@id/backIB"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <View
+        android:id="@+id/view_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/colorAppGrey"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/addNewCasePageToolbar" />
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:visibility="gone"
+        android:id="@+id/buttonChecked"
+        android:layout_width="@dimen/view_horizontal_size"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/view_shape_grey"
+        android:fontFamily="@font/font_semibold"
+        android:drawableStart="@drawable/ic_checked_green"
+        android:paddingStart="15dp"
+        android:paddingEnd="100dp"
+        android:text="@string/regarding_shop"
+        android:textColor="@color/colorAppGreen"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/view_toolbar" />
+
+    <RelativeLayout
+        android:visibility="gone"
+        android:id="@+id/choseMarketRL"
+        android:layout_width="@dimen/view_horizontal_size"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="@dimen/view_margin_top"
+        android:background="@drawable/view_shape_grey"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/buttonChecked">
+
+        <Spinner
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:entries="@array/shop_name" />
+
+    </RelativeLayout>
+
+    <EditText
+        android:id="@+id/ticketTitleET"
+        android:layout_width="@dimen/view_horizontal_size"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="@dimen/view_margin_top"
+        android:background="@drawable/view_shape_grey"
+        android:fontFamily="@font/font_regular"
+        android:hint="@string/cause_of_the_problem"
+        android:inputType="text"
+        android:padding="12dp"
+        android:textColorHint="@color/colorAppOffDark"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/choseMarketRL" />
+
+    <EditText
+        android:id="@+id/ticketContentET"
+        android:layout_width="@dimen/view_horizontal_size"
+        android:layout_height="wrap_content"
+        android:lines="7"
+        android:layout_marginTop="@dimen/view_margin_top"
+        android:background="@drawable/view_shape_grey"
+        android:fontFamily="@font/font_regular"
+        android:gravity="start"
+        android:hint="@string/write_your_problem_here"
+        android:inputType="textMultiLine"
+        android:padding="12dp"
+        android:textColorHint="@color/colorAppDark"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ticketTitleET" />
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/sendButton"
+        android:layout_width="@dimen/view_horizontal_size"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/view_shape_pink_all"
+        android:fontFamily="@font/font_semibold"
+        android:text="@string/send"
+        android:textAlignment="center"
+        android:textColor="@color/colorAppWhite"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ticketContentET" />
+
+    <ProgressBar
+        android:visibility="gone"
+        android:id="@+id/indicatorPB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/sendButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

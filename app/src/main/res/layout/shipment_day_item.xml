@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AppCompatButton
+    android:id="@+id/dayBtn"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="8dp"
+    android:text="@string/friday"
+    android:textSize="14sp"
+    android:textColor="@color/colorAppGreen"
+    android:background="@drawable/view_shape_green"/>

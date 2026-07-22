@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorAppWhite">
+
+    <TextView
+        android:id="@+id/textView53"
+        android:layout_width="200dp"
+        android:layout_height="35dp"
+        android:layout_marginTop="12dp"
+        android:fontFamily="@font/font_semibold"
+        android:gravity="center"
+        android:text="@string/again"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/weekRadioButton"
+        android:layout_width="@dimen/view_horizontal_size"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/view_shape_green"
+        android:button="@drawable/view_shape_grey"
+        android:drawableStart="@drawable/ic_picked_green"
+        android:drawablePadding="10dp"
+        android:fontFamily="@font/font_regular"
+        android:paddingStart="16dp"
+        android:paddingLeft="16dp"
+        android:paddingEnd="16dp"
+        android:paddingRight="16dp"
+        android:text="@string/week"
+        android:textAlignment="textStart"
+        android:textColor="@color/colorAppGreen"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView53" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/weekConstraintLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/weekRadioButton">
+
+
+        <CheckBox
+            android:id="@+id/buttonSaturday"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/view_shape_grey"
+            android:fontFamily="@font/font_regular"
+            android:text="@string/saturday"
+            android:textAlignment="textStart"
+            android:textColor="@color/colorAppGrey"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <LinearLayout
+            android:id="@+id/saturdaySpinner"
+            android:layout_width="144dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            android:background="@drawable/view_shape_grey"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <Spinner
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:entries="@array/time" />
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/buttonSunday"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/view_shape_green"
+            android:checked="true"
+            android:fontFamily="@font/font_regular"
+            android:text="@string/sunday"
+            android:textAlignment="textStart"
+            android:textColor="@color/colorAppGreen"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/buttonSaturday" />
+
+        <LinearLayout
+            android:id="@+id/sundaySpinner"
+            android:layout_width="144dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            android:background="@drawable/view_shape_green"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/saturdaySpinner">
+
+            <Spinner
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:entries="@array/time" />
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/buttonMonday"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/view_shape_grey"
+            android:fontFamily="@font/font_regular"
+            android:text="@string/monday"
+            android:textAlignment="textStart"
+            android:textColor="@color/colorAppGrey"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/buttonSunday" />
+
+        <LinearLayout
+            android:id="@+id/mondaySpinner"
+            android:layout_width="144dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            android:background="@drawable/view_shape_grey"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/sundaySpinner">
+
+            <Spinner
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:entries="@array/time" />
+        </LinearLayout>
+
+
+        <CheckBox
+            android:id="@+id/buttonTuesday"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/view_shape_grey"
+            android:fontFamily="@font/font_regular"
+            android:text="@string/tuesday"
+            android:textAlignment="textStart"
+            android:textColor="@color/colorAppGrey"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/buttonMonday" />
+
+        <LinearLayout
+            android:id="@+id/tuesdaySpinner"
+            android:layout_width="144dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            android:background="@drawable/view_shape_grey"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/mondaySpinner">
+
+            <Spinner
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:entries="@array/time" />
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/buttonWednesday"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/view_shape_grey"
+            android:fontFamily="@font/font_regular"
+            android:text="@string/wednesday"
+            android:textAlignment="textStart"
+            android:textColor="@color/colorAppGrey"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/buttonTuesday" />
+
+        <LinearLayout
+            android:id="@+id/wednesdaySpinner"
+            android:layout_width="144dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            android:background="@drawable/view_shape_grey"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tuesdaySpinner">
+
+            <Spinner
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:entries="@array/time" />
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/buttonThursday"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/view_shape_green"
+            android:checked="true"
+            android:fontFamily="@font/font_regular"
+            android:text="@string/thursday"
+            android:textAlignment="textStart"
+            android:textColor="@color/colorAppGreen"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/buttonWednesday" />
+
+        <LinearLayout
+            android:id="@+id/thursdaySpinner"
+            android:layout_width="144dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            android:background="@drawable/view_shape_green"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/wednesdaySpinner">
+
+            <Spinner
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:entries="@array/time" />
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/buttonFriday"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/view_shape_green"
+            android:checked="true"
+            android:fontFamily="@font/font_regular"
+            android:text="@string/friday"
+            android:textAlignment="textStart"
+            android:textColor="@color/colorAppGreen"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/buttonThursday" />
+
+        <LinearLayout
+            android:id="@+id/fridaySpinner"
+            android:layout_width="144dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            android:background="@drawable/view_shape_green"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/thursdaySpinner">
+
+            <Spinner
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:entries="@array/time" />
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/monthRadioButton"
+        android:layout_width="@dimen/view_horizontal_size"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/view_shape_grey"
+        android:button="@drawable/view_shape_grey"
+        android:drawableStart="@drawable/ic_unpicked_dim"
+        android:drawablePadding="10dp"
+        android:fontFamily="@font/font_regular"
+        android:paddingStart="16dp"
+        android:paddingLeft="16dp"
+        android:paddingEnd="16dp"
+        android:paddingRight="16dp"
+        android:text="@string/every_month"
+        android:textAlignment="textStart"
+        android:textColor="@color/colorAppGrey"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/weekConstraintLayout" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/monthConstraintLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/monthRadioButton">
+
+
+        <LinearLayout
+            android:id="@+id/maleRadioButton"
+            android:layout_width="204dp"
+            android:layout_height="@dimen/view_vertical_size"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/view_shape_grey"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.appcompat.widget.AppCompatSpinner
+                android:id="@+id/daySpinner"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:entries="@array/days"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"/>
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/addDayButton2"
+            android:layout_width="96dp"
+            android:layout_height="@dimen/view_vertical_size"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            android:background="@drawable/view_shape_pink_all"
+            android:drawableEnd="@drawable/ic_add_white"
+            android:fontFamily="@font/font_semibold"
+            android:paddingStart="12dp"
+            android:paddingLeft="12dp"
+            android:paddingEnd="12dp"
+            android:paddingRight="12dp"
+            android:text="@string/add"
+            android:textColor="@color/colorAppWhite"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/dayRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="8dp"
+            tools:listitem="@layout/day_recycler_view"
+            android:orientation="horizontal"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/maleRadioButton" />
+
+        <LinearLayout
+            android:id="@+id/time10Spinner"
+            android:layout_width="@dimen/view_horizontal_size"
+            android:layout_height="@dimen/view_vertical_size"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/view_shape_grey"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/dayRecyclerView">
+
+            <Spinner
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:entries="@array/time" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/saveButton"
+        android:layout_width="@dimen/view_horizontal_size"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/view_shape_pink_all"
+        android:fontFamily="@font/font_semibold"
+        android:text="@string/save"
+        android:textColor="@color/colorAppWhite"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/monthConstraintLayout" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

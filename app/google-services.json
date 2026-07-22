@@ -1,0 +1,83 @@
+{
+  "project_info": {
+    "project_number": "578429152651",
+    "firebase_url": "https://ai5edma.firebaseio.com",
+    "project_id": "ai5edma",
+    "storage_bucket": "ai5edma.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:578429152651:android:d0ddf2c19b53ef8cc8938e",
+        "android_client_info": {
+          "package_name": "com.aykhedma"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "578429152651-oeapnnhagr0sarrf8htvl61qbaf27bgb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcVIEJGq1fPUnHYCHcew8KtNH1INPsKOA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "578429152651-oeapnnhagr0sarrf8htvl61qbaf27bgb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "578429152651-rc09oi18vsqlell34sa39n0eit025e9j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "ai5edma.client.ios"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:578429152651:android:fafea558e8ac9e46c8938e",
+        "android_client_info": {
+          "package_name": "com.aykhedma.delivery"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "578429152651-oeapnnhagr0sarrf8htvl61qbaf27bgb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcVIEJGq1fPUnHYCHcew8KtNH1INPsKOA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "578429152651-oeapnnhagr0sarrf8htvl61qbaf27bgb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "578429152651-rc09oi18vsqlell34sa39n0eit025e9j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "ai5edma.client.ios"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

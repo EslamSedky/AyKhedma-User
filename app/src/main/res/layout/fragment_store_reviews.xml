@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    tools:context="com.aykhedma.view.store.StoreReviewsFragment">
+
+    <TextView
+        android:id="@+id/ratingTV"
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/font_bold"
+        android:text="@string/general_evaluation"
+        android:textColor="@color/colorAppDark"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <RatingBar
+        android:id="@+id/ratingRB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:isIndicator="true"
+        android:numStars="5"
+        android:progressTint="@color/colorAppYellow"
+        android:secondaryProgressTint="@android:color/transparent"
+        android:stepSize="1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ratingTV"
+        tools:rating="3" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/evaluationButton"
+        android:layout_width="@dimen/view_horizontal_size"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="@dimen/view_margin_top"
+        android:background="@drawable/view_shape_pink_all"
+        android:fontFamily="@font/font_semibold"
+        android:text="@string/add_your_evaluation"
+        android:textColor="@color/colorAppWhite"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ratingRB" />
+
+
+    <View
+        android:id="@+id/view_evaluation"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="16dp"
+        android:background="@color/colorAppGrey"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/evaluationButton" />
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/reviewsRecycleView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/view_evaluation"
+        tools:listitem="@layout/reviews_recycler_view" />
+
+
+    <ProgressBar
+        android:id="@+id/indicatorPB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/reviewsRecycleView"
+        app:layout_constraintEnd_toEndOf="@id/reviewsRecycleView"
+        app:layout_constraintStart_toStartOf="@id/reviewsRecycleView"
+        app:layout_constraintTop_toTopOf="@id/reviewsRecycleView" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

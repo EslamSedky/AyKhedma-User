@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="@color/colorAppWhite"
+    android:orientation="vertical">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/headerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/userImageView"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="64dp"
+            android:background="@drawable/user_image_shape"
+            android:contentDescription="@string/user_image"
+            android:padding="8dp"
+            android:src="@mipmap/avatar"
+            app:layout_constraintWidth_percent="0.3"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <TextView
+            android:id="@+id/userNameTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginBottom="12dp"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/user_name"
+            android:textColor="@color/colorAppDark"
+            android:textSize="14sp"
+            android:maxLines="1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/userImageView"
+            app:layout_constraintTop_toTopOf="@id/userImageView"
+            app:layout_constraintBottom_toBottomOf="@id/userImageView"/>
+
+        <TextView
+            android:id="@+id/mailTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="24dp"
+            android:fontFamily="@font/font_regular"
+            android:text="@string/email"
+            android:textColor="@color/colorAppDark"
+            android:textSize="12sp"
+            android:maxLines="1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/userImageView"
+            app:layout_constraintTop_toBottomOf="@+id/userNameTextView" />
+
+
+        <View
+            android:id="@+id/line"
+            android:layout_width="232dp"
+            android:layout_height="2dp"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="32dp"
+            android:background="@color/colorAppGreen"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/userImageView" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/contentLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/mainBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="16dp"
+            android:background="@android:color/transparent"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/main"
+            android:textColor="@color/colorAppGreen"
+            android:textSize="16sp"
+            android:textAlignment="textStart"
+            android:textAllCaps="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/favouriteBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="8dp"
+            android:background="@android:color/transparent"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/favourite"
+            android:textColor="@color/colorAppDark"
+            android:textSize="16sp"
+            android:textAlignment="textStart"
+            android:textAllCaps="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/mainBtn"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/cartBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="8dp"
+            android:background="@android:color/transparent"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/basket"
+            android:textColor="@color/colorAppDark"
+            android:textSize="16sp"
+            android:textAlignment="textStart"
+            android:textAllCaps="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/favouriteBtn"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/ordersBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="8dp"
+            android:background="@android:color/transparent"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/track_orders"
+            android:textColor="@color/colorAppDark"
+            android:textSize="16sp"
+            android:textAlignment="textStart"
+            android:textAllCaps="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/cartBtn"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/ticketsBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="8dp"
+            android:background="@android:color/transparent"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/cases"
+            android:textColor="@color/colorAppDark"
+            android:textSize="16sp"
+            android:textAlignment="textStart"
+            android:textAllCaps="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/ordersBtn"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/settingsBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="8dp"
+            android:background="@android:color/transparent"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/settings"
+            android:textColor="@color/colorAppDark"
+            android:textSize="16sp"
+            android:textAlignment="textStart"
+            android:textAllCaps="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/ticketsBtn"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/logoutBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/exit"
+            android:textColor="@color/colorAppDark"
+            android:textSize="16sp"
+            android:textAlignment="textStart"
+            android:textAllCaps="false"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/settingsBtn"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</LinearLayout>

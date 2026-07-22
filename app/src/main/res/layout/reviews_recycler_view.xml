@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/view_margin_right_or_left"
+    android:layout_marginTop="4dp"
+    android:layout_marginEnd="@dimen/view_margin_right_or_left"
+    android:layout_marginBottom="4dp"
+    android:background="@drawable/view_shape_off_white_rectangel">
+
+    <!--<ImageView
+        android:id="@+id/photoIV"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="0dp"
+        android:background="@drawable/view_shape_grey"
+        android:contentDescription="@string/user_image"
+        android:scaleType="fitXY"
+        android:src="@mipmap/person"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/reviewerNameTV"
+        android:layout_width="wrap_content"
+        android:layout_height="23dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="0dp"
+        android:layout_toEndOf="@+id/photoIV"
+        android:fontFamily="@font/font_regular"
+        android:text="@string/name"
+        android:textColor="@color/colorAppDark"
+        android:textSize="12sp"
+        android:visibility="gone" />-->
+
+    <LinearLayout
+        android:id="@+id/ll_rating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <RatingBar
+            android:id="@+id/ratingRB"
+            style="@style/Widget.AppCompat.RatingBar.Small"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:isIndicator="true"
+            android:numStars="5"
+            android:progressTint="@color/colorAppYellow"
+            android:scaleX=".8"
+            android:scaleY=".8"
+            android:stepSize="1"
+            tools:rating="2" />
+
+        <TextView
+            android:id="@+id/dateTimeTV"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/font_regular"
+            android:textColor="@color/colorAppGrey"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="@id/ratingRB"
+            app:layout_constraintStart_toStartOf="@id/ratingRB"
+            app:layout_constraintTop_toBottomOf="@id/ratingRB"
+            tools:text="@string/time4" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/contentTV"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:fontFamily="@font/font_regular"
+        android:textColor="@color/colorAppDark"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/ll_rating"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="@string/details" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.aykhedma.view.order.PaymentDateActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/paymentDatePageToolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@android:color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageButton
+                android:id="@+id/backImageButton"
+                android:layout_width="@dimen/image_button_width_or_height"
+                android:layout_height="@dimen/image_button_width_or_height"
+                android:background="@color/colorAppWhite"
+                android:contentDescription="@string/back_green"
+                android:src="@drawable/ic_back_green"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:fontFamily="@font/font_bold"
+                android:text="@string/payment_steps"
+                android:textColor="@color/colorAppGreen"
+                android:textSize="18sp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@id/backImageButton"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <View
+        android:id="@+id/view_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/colorAppGrey"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/paymentDatePageToolbar" />
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/view_toolbar">
+
+        <RelativeLayout
+            android:id="@+id/addressRL"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/view_shape_grey"
+            app:layout_constraintWidth_percent="0.25"
+            app:layout_constraintDimensionRatio="1.2:1"
+            app:layout_constraintStart_toEndOf="@id/dateRL"
+            app:layout_constraintEnd_toStartOf="@id/paymentRL"
+            app:layout_constraintTop_toTopOf="@id/dateRL"
+            app:layout_constraintBottom_toBottomOf="@id/dateRL">
+
+            <ImageView
+                android:id="@+id/address_icon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="12dp"
+                android:contentDescription="@string/address_icon"
+                android:src="@drawable/ic_address_dim" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/address_icon"
+                android:layout_centerHorizontal="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="4dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp"
+                android:gravity="center"
+                android:fontFamily="@font/font_semibold"
+                android:text="@string/select_the_address"
+                android:textAlignment="gravity"
+                android:textColor="@color/colorAppGrey"
+                android:textSize="12sp" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/dateRL"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="@dimen/view_margin_right_or_left"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/view_shape_green"
+            app:layout_constraintWidth_percent="0.25"
+            app:layout_constraintDimensionRatio="1.2:1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/date_icon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="12dp"
+                android:contentDescription="@string/date_icon"
+                android:src="@drawable/ic_date_icon" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/date_icon"
+                android:layout_centerHorizontal="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="4dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp"
+                android:gravity="center"
+                android:fontFamily="@font/font_semibold"
+                android:text="@string/delivery_time"
+                android:textColor="@color/colorAppDark"
+                android:textSize="12sp"
+                android:textAlignment="gravity"/>
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/paymentRL"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginEnd="@dimen/view_margin_right_or_left"
+            android:background="@drawable/view_shape_grey"
+            app:layout_constraintWidth_percent="0.25"
+            app:layout_constraintDimensionRatio="1.2:1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/addressRL"
+            app:layout_constraintBottom_toBottomOf="@id/addressRL">
+
+            <ImageView
+                android:id="@+id/payment_icon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="12dp"
+                android:contentDescription="@string/payment_icon"
+                android:src="@drawable/ic_payment_dim" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/payment_icon"
+                android:layout_centerHorizontal="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="4dp"
+                android:layout_marginEnd="4dp"
+                android:layout_marginStart="4dp"
+                android:fontFamily="@font/font_semibold"
+                android:gravity="center"
+                android:text="@string/payment_method"
+                android:textAlignment="gravity"
+                android:textColor="@color/colorAppGrey"
+                android:textSize="12sp" />
+        </RelativeLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/dayFilterRV"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            tools:listitem="@layout/shipment_day_item"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            android:orientation="horizontal"
+            tools:itemCount="3"
+            app:layout_constraintTop_toBottomOf="@id/dateRL"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/timeSlotsRV"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            tools:listitem="@layout/shipment_slot_item"
+            tools:itemCount="5"
+            app:layout_constraintTop_toBottomOf="@id/dayFilterRV"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/continueButton"/>
+
+        <TextView
+            android:visibility="gone"
+            android:id="@+id/slotsUnavailableTV"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:text="@string/shipment_slots_unavailable"
+            android:gravity="center"
+            android:textSize="17sp"
+            android:textColor="@color/colorAppGreen"
+            android:fontFamily="@font/font_regular"
+            app:layout_constraintTop_toBottomOf="@id/dayFilterRV"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/continueButton"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:clickable="true"
+            android:id="@+id/nowRadioButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/view_shape_green"
+            android:drawableStart="@drawable/ic_picked_green"
+            android:fontFamily="@font/font_regular"
+            android:paddingStart="16dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:paddingEnd="16dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            android:textAllCaps="false"
+            android:text="@string/the_earliest_delivery_date"
+            android:textColor="@color/colorAppGreen"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/dateRL"
+            android:focusable="true" />
+
+        <TextView
+            android:visibility="gone"
+            android:id="@+id/timeNoteTV"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            android:fontFamily="@font/font_regular"
+            android:textColor="@color/colorAppRed"
+            android:textSize="14sp"
+            android:text="@string/store_closed_note"
+            app:layout_constraintTop_toBottomOf="@id/nowRadioButton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:src="@drawable/next_icn"
+            android:tint="@color/colorAppGrey"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintTop_toTopOf="@id/dateRL"
+            app:layout_constraintBottom_toBottomOf="@id/dateRL"
+            app:layout_constraintStart_toEndOf="@id/dateRL"
+            app:layout_constraintEnd_toStartOf="@id/addressRL"/>
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:src="@drawable/next_icn"
+            android:tint="@color/colorAppGrey"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintTop_toTopOf="@id/dateRL"
+            app:layout_constraintBottom_toBottomOf="@id/dateRL"
+            app:layout_constraintStart_toEndOf="@id/addressRL"
+            app:layout_constraintEnd_toStartOf="@id/paymentRL"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:visibility="gone"
+            android:clickable="true"
+            android:layout_marginTop="12dp"
+            android:id="@+id/laterRadioButton"
+            android:layout_width="@dimen/view_horizontal_size"
+            android:layout_height="@dimen/view_vertical_size"
+            android:background="@drawable/view_shape_grey"
+            android:drawableStart="@drawable/ic_unpicked_dim"
+            android:fontFamily="@font/font_regular"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:text="@string/schedule_appointments"
+            android:textColor="@color/colorAppGrey"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/nowRadioButton"
+            android:focusable="true" />
+
+
+        <RelativeLayout
+            android:visibility="gone"
+            android:id="@+id/favouriteRelativeLayout"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="12dp"
+            app:layout_constraintStart_toStartOf="@id/nowRadioButton"
+            app:layout_constraintEnd_toEndOf="@id/nowRadioButton"
+            app:layout_constraintTop_toBottomOf="@id/laterRadioButton">
+
+
+            <LinearLayout
+                android:id="@+id/daySpinner"
+                android:layout_width="150dp"
+                android:layout_height="match_parent"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentBottom="true"
+                android:background="@drawable/view_shape_grey">
+
+                <Spinner
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginEnd="5dp"
+                    android:entries="@array/day" />
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/saturdaySpinner"
+                android:layout_width="150dp"
+                android:layout_height="match_parent"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="12dp"
+                android:layout_toEndOf="@+id/daySpinner"
+                android:background="@drawable/view_shape_grey">
+
+                <Spinner
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginEnd="5dp"
+                    android:entries="@array/time" />
+            </LinearLayout>
+
+
+        </RelativeLayout>
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:visibility="gone"
+            android:id="@+id/buttonChecked"
+            android:layout_width="@dimen/view_horizontal_size"
+            android:layout_height="@dimen/view_vertical_size"
+            android:layout_marginTop="@dimen/view_margin_top"
+            android:background="@drawable/view_shape_green"
+            android:fontFamily="@font/font_regular"
+            android:padding="8dp"
+            android:paddingStart="15dp"
+            android:paddingEnd="15dp"
+            android:text="@string/request_again"
+            android:textColor="@color/colorAppGreen"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/favouriteRelativeLayout" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/continueButton"
+            android:layout_width="@dimen/view_horizontal_size"
+            android:layout_height="@dimen/view_vertical_size"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/view_shape_pink_all"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/continue2"
+            android:textColor="@color/colorAppWhite"
+            android:textSize="16sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    tools:context="com.aykhedma.view.settings.SettingsFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:visibility="gone"
+            android:id="@+id/personalInfoButton"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/view_vertical_size"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/view_shape_grey"
+            android:drawableStart="@drawable/ic_profile_green"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/personal_info"
+            android:textColor="@color/colorAppDark"
+            android:textSize="16sp"
+            android:textAllCaps="false"
+            android:paddingEnd="16dp"
+            android:paddingStart="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:visibility="gone"
+            android:id="@+id/shippingInfoBtn"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/view_vertical_size"
+            android:layout_marginTop="@dimen/view_margin_top"
+            android:background="@drawable/view_shape_grey"
+            android:drawableStart="@drawable/ic_address_green"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/shipping_data"
+            android:textColor="@color/colorAppDark"
+            android:textSize="16sp"
+            android:textAllCaps="false"
+            android:paddingEnd="16dp"
+            android:paddingStart="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/personalInfoButton" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:visibility="gone"
+            android:id="@+id/changePasswordButton"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/view_vertical_size"
+            android:layout_marginTop="@dimen/view_margin_top"
+            android:background="@drawable/view_shape_grey"
+            android:drawableStart="@drawable/ic_change_pw_green"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/change_password"
+            android:textColor="@color/colorAppDark"
+            android:textSize="16sp"
+            android:textAllCaps="false"
+            android:paddingEnd="16dp"
+            android:paddingStart="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/shippingInfoBtn" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/changeLanguageButton"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/view_vertical_size"
+            android:layout_marginTop="@dimen/view_margin_top"
+            android:background="@drawable/view_shape_grey"
+            android:drawableStart="@drawable/ic_languages_green"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/change_language"
+            android:textColor="@color/colorAppDark"
+            android:textSize="16sp"
+            android:textAllCaps="false"
+            android:paddingEnd="16dp"
+            android:paddingStart="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/changePasswordButton" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:visibility="gone"
+            android:id="@+id/button5"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/view_vertical_size"
+            android:layout_marginTop="@dimen/view_margin_top"
+            android:background="@drawable/view_shape_grey"
+            android:drawableStart="@drawable/ic_about_us_green"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/who_are_we"
+            android:textColor="@color/colorAppDark"
+            android:textSize="16sp"
+            android:textAllCaps="false"
+            android:paddingEnd="16dp"
+            android:paddingStart="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/changeLanguageButton" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/contactUsButton"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/view_vertical_size"
+            android:layout_marginTop="@dimen/view_margin_top"
+            android:background="@drawable/view_shape_grey"
+            android:drawableStart="@drawable/ic_contact_us_green"
+            android:fontFamily="@font/font_semibold"
+            android:text="@string/contact_us"
+            android:textColor="@color/colorAppDark"
+            android:textSize="16sp"
+            android:textAllCaps="false"
+            android:paddingEnd="16dp"
+            android:paddingStart="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/button5" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

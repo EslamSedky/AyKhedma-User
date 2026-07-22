@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="84dp"
+    android:layout_marginStart="@dimen/view_margin_right_or_left"
+    android:layout_marginEnd="@dimen/view_margin_right_or_left"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/view_shape_off_white_rectangel">
+
+
+    <ImageView
+        android:id="@+id/photoIV"
+        android:layout_width="84dp"
+        android:layout_height="84dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentBottom="true"
+        android:contentDescription="@string/red_onions"
+        android:scaleType="fitXY"
+        android:src="@mipmap/red_onions" />
+
+
+    <TextView
+        android:id="@+id/nameTV"
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="9dp"
+        android:layout_marginTop="8dp"
+        android:layout_toEndOf="@+id/photoIV"
+        android:fontFamily="@font/font_semibold"
+        android:text="@string/red_onions"
+        android:textColor="@color/colorAppDark"
+        android:textSize="16sp" />
+
+    <ImageButton
+        android:id="@+id/downIB"
+        android:layout_width="@dimen/image_button_width_or_height"
+        android:layout_height="@dimen/image_button_width_or_height"
+        android:layout_below="@+id/nameTV"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="5dp"
+        android:layout_toEndOf="@+id/photoIV"
+        android:background="@android:color/transparent"
+        android:contentDescription="@string/quantity_down"
+        android:src="@drawable/ic_quantity_down_dim" />
+
+    <TextView
+        android:id="@+id/quantityTV"
+        android:layout_width="30dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/nameTV"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="5dp"
+        android:layout_toEndOf="@+id/downIB"
+        android:fontFamily="@font/font_bold"
+        android:textAlignment="center"
+        android:gravity="center"
+        android:text="1"
+        android:textColor="@color/colorAppDark"
+        android:textSize="16sp" />
+
+    <ImageButton
+        android:id="@+id/upIB"
+        android:layout_width="@dimen/image_button_width_or_height"
+        android:layout_height="@dimen/image_button_width_or_height"
+        android:layout_below="@+id/nameTV"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="8dp"
+        android:layout_toEndOf="@+id/quantityTV"
+        android:background="@android:color/transparent"
+        android:contentDescription="@string/quantity_up"
+        android:src="@drawable/ic_quantity_up_green" />
+
+
+    <ImageButton
+        android:id="@+id/deleteIB"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:background="@drawable/view_shape_grey_all_2_radius"
+        android:contentDescription="@string/delete"
+        android:src="@drawable/ic_delete_white" />
+
+    <TextView
+        android:id="@+id/priceTV"
+        android:layout_width="wrap_content"
+        android:layout_height="33dp"
+        android:layout_below="@+id/deleteIB"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="7dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="8dp"
+        android:fontFamily="@font/font_bold"
+        android:text="@string/price5"
+        android:textColor="@color/colorAppGreen"
+        android:textSize="18sp" />
+
+</RelativeLayout>

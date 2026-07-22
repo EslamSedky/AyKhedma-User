@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    tools:context="com.aykhedma.view.addresses.TheMainAddressActivity">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/gl50"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.5"/>
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/theMainAddressPageToolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@android:color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageButton
+                android:id="@+id/backImageButton"
+                android:layout_width="@dimen/image_button_width_or_height"
+                android:layout_height="@dimen/image_button_width_or_height"
+                android:background="@color/colorAppWhite"
+                android:contentDescription="@string/back_green"
+                android:src="@drawable/ic_back_green"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:fontFamily="@font/font_bold"
+                android:text="@string/the_main_address"
+                android:textColor="@color/colorAppGreen"
+                android:textSize="18sp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@id/backImageButton"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.appcompat.widget.Toolbar>
+
+
+    <View
+        android:id="@+id/view_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/colorAppGrey"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/theMainAddressPageToolbar" />
+
+
+    <LinearLayout
+        android:id="@+id/addressRadioGroup"
+        android:layout_width="@dimen/view_horizontal_size"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/view_toolbar">
+
+
+
+    </LinearLayout>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/homeButton"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:background="@drawable/view_shape_grey"
+        android:button="@drawable/view_shape_grey"
+        android:drawableStart="@drawable/ic_picked_green"
+        android:fontFamily="@font/font_semibold"
+        android:paddingStart="16dp"
+        android:paddingLeft="16dp"
+        android:paddingEnd="16dp"
+        android:paddingRight="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="8dp"
+        android:text="@string/home"
+        android:textAlignment="center"
+        android:textColor="@color/colorAppGreen"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/view_toolbar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/gl50" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/workButton"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:background="@drawable/view_shape_grey"
+        android:button="@drawable/view_shape_grey"
+        android:drawableStart="@drawable/ic_unpicked_dim"
+        android:fontFamily="@font/font_semibold"
+        android:paddingStart="16dp"
+        android:paddingLeft="16dp"
+        android:paddingEnd="16dp"
+        android:paddingRight="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="32dp"
+        android:text="@string/work"
+        android:textAlignment="center"
+        android:textColor="@color/colorAppGrey"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/view_toolbar"
+        app:layout_constraintStart_toEndOf="@id/gl50"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <Spinner
+        android:id="@+id/chooseTheCountryS"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="16dp"
+        android:entries="@array/national"
+        android:background="@drawable/view_shape_grey"
+        app:layout_constraintStart_toStartOf="@id/homeButton"
+        app:layout_constraintEnd_toEndOf="@id/homeButton"
+        app:layout_constraintTop_toBottomOf="@id/homeButton" />
+
+    <Spinner
+        android:id="@+id/chooseCityS"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="16dp"
+        android:entries="@array/city"
+        android:background="@drawable/view_shape_grey"
+        app:layout_constraintStart_toStartOf="@id/workButton"
+        app:layout_constraintEnd_toEndOf="@id/workButton"
+        app:layout_constraintTop_toBottomOf="@id/workButton" />
+
+
+    <EditText
+        android:id="@+id/regionEditText"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="@dimen/view_margin_top"
+        android:background="@drawable/view_shape_grey"
+        android:fontFamily="@font/font_regular"
+        android:hint="@string/region"
+        android:inputType="text"
+        android:padding="12dp"
+        android:textColorHint="@color/colorAppOffDark"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/chooseCityS"
+        app:layout_constraintStart_toStartOf="@id/chooseTheCountryS"
+        app:layout_constraintTop_toBottomOf="@+id/chooseTheCountryS" />
+
+
+    <EditText
+        android:id="@+id/neighborhoodEditText"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="@dimen/view_margin_top"
+        android:background="@drawable/view_shape_grey"
+        android:fontFamily="@font/font_regular"
+        android:hint="@string/neighborhood"
+        android:inputType="text"
+        android:padding="12dp"
+        android:textColorHint="@color/colorAppOffDark"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/chooseCityS"
+        app:layout_constraintStart_toStartOf="@id/chooseTheCountryS"
+        app:layout_constraintTop_toBottomOf="@+id/regionEditText" />
+
+    <EditText
+        android:id="@+id/roadEditText"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="@dimen/view_margin_top"
+        android:background="@drawable/view_shape_grey"
+        android:fontFamily="@font/font_regular"
+        android:hint="@string/road"
+        android:inputType="text"
+        android:padding="12dp"
+        android:textColorHint="@color/colorAppDark"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/homeButton"
+        app:layout_constraintEnd_toEndOf="@id/homeButton"
+        app:layout_constraintTop_toBottomOf="@+id/neighborhoodEditText" />
+
+
+    <EditText
+        android:id="@+id/realEstateEditText"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="@dimen/view_margin_top"
+        android:background="@drawable/view_shape_grey"
+        android:fontFamily="@font/font_regular"
+        android:hint="@string/realEstate"
+        android:inputType="text"
+        android:padding="12dp"
+        android:textColorHint="@color/colorAppDark"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/workButton"
+        app:layout_constraintStart_toStartOf="@+id/workButton"
+        app:layout_constraintTop_toBottomOf="@+id/neighborhoodEditText" />
+
+
+    <EditText
+        android:id="@+id/roleEditText"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="@dimen/view_margin_top"
+        android:background="@drawable/view_shape_grey"
+        android:fontFamily="@font/font_regular"
+        android:hint="@string/role"
+        android:inputType="text"
+        android:padding="12dp"
+        android:textColorHint="@color/colorAppDark"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/homeButton"
+        app:layout_constraintEnd_toEndOf="@id/homeButton"
+        app:layout_constraintTop_toBottomOf="@+id/roadEditText" />
+
+
+    <EditText
+        android:id="@+id/EditText"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="@dimen/view_margin_top"
+        android:background="@drawable/view_shape_grey"
+        android:fontFamily="@font/font_regular"
+        android:hint="@string/flat"
+        android:inputType="text"
+        android:padding="12dp"
+        android:textColorHint="@color/colorAppDark"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/workButton"
+        app:layout_constraintStart_toStartOf="@+id/workButton"
+        app:layout_constraintTop_toBottomOf="@+id/realEstateEditText" />
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/saveButton"
+        android:layout_width="@dimen/view_horizontal_size"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/view_shape_pink_all"
+        android:fontFamily="@font/font_semibold"
+        android:text="@string/save"
+        android:textColor="@color/colorAppWhite"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/roleEditText" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

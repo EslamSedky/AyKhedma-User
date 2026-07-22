@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    tools:context="com.aykhedma.view.store.StoreInfoFragment">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/gl50"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.5" />
+
+            <View
+                android:id="@+id/line1"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_margin="32dp"
+                android:background="@color/colorAppOffWhite"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/deliveryFeesLblTV"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:fontFamily="@font/font_semibold"
+                android:text="@string/cost_of_delivery"
+                android:textAlignment="center"
+                android:textColor="@color/colorAppDark"
+                android:textSize="12sp"
+                app:layout_constraintWidth_percent="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/line1" />
+
+            <TextView
+                android:id="@+id/deliveryFeesTV"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:fontFamily="@font/font_semibold"
+                android:text="@string/price"
+                android:textAlignment="center"
+                android:textColor="@color/colorAppGreen"
+                android:textSize="14sp"
+                app:layout_constraintStart_toStartOf="@id/deliveryFeesLblTV"
+                app:layout_constraintEnd_toEndOf="@id/deliveryFeesLblTV"
+                app:layout_constraintTop_toBottomOf="@+id/deliveryFeesLblTV" />
+
+            <View
+                android:id="@+id/line3"
+                android:layout_width="1dp"
+                android:layout_height="0dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"
+                android:background="@color/colorAppOffWhite"
+                app:layout_constraintStart_toEndOf="@id/deliveryFeesLblTV"
+                app:layout_constraintTop_toBottomOf="@+id/line1"
+                app:layout_constraintBottom_toTopOf="@id/line2"/>
+
+
+            <TextView
+                android:id="@+id/deliveryTimeLblTV"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:fontFamily="@font/font_semibold"
+                android:text="@string/the_delivery_time"
+                android:textColor="@color/colorAppDark"
+                android:textSize="12sp"
+                android:textAlignment="center"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/line3"
+                app:layout_constraintTop_toBottomOf="@+id/line1" />
+
+
+            <TextView
+                android:id="@+id/deliveryTimeTV"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:fontFamily="@font/font_semibold"
+                android:text="@string/time"
+                android:textColor="@color/colorAppGreen"
+                android:textSize="14sp"
+                android:textAlignment="center"
+                app:layout_constraintStart_toEndOf="@+id/line3"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/deliveryTimeLblTV" />
+
+            <View
+                android:visibility="gone"
+                android:id="@+id/line4"
+                android:layout_width="1dp"
+                android:layout_height="0dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"
+                android:background="@color/colorAppOffWhite"
+                app:layout_constraintEnd_toStartOf="@id/prepareTimeLblTV"
+                app:layout_constraintTop_toBottomOf="@+id/line1"
+                app:layout_constraintBottom_toTopOf="@id/line2"/>
+
+            <TextView
+                android:visibility="gone"
+                android:id="@+id/prepareTimeLblTV"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:fontFamily="@font/font_semibold"
+                android:text="@string/processing_time"
+                android:textColor="@color/colorAppDark"
+                android:textSize="12sp"
+                android:textAlignment="center"
+                app:layout_constraintWidth_percent="0.33"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/line1" />
+
+
+            <TextView
+                android:visibility="gone"
+                android:id="@+id/prepareTimeTV"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/font_semibold"
+                android:text="@string/time2"
+                android:textAlignment="center"
+                android:textColor="@color/colorAppYellow"
+                android:textSize="12sp"
+                app:layout_constraintEnd_toEndOf="@id/prepareTimeLblTV"
+                app:layout_constraintStart_toStartOf="@id/prepareTimeLblTV"
+                app:layout_constraintTop_toBottomOf="@+id/prepareTimeLblTV" />
+
+            <View
+                android:id="@+id/line2"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="7dp"
+                android:layout_marginStart="32dp"
+                android:layout_marginEnd="32dp"
+                android:background="@color/colorAppOffWhite"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/deliveryTimeTV" />
+
+            <TextView
+                android:visibility="gone"
+                android:id="@+id/descriptionTV"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginStart="32dp"
+                android:layout_marginEnd="32dp"
+                android:fontFamily="@font/font_regular"
+                android:text="@string/text"
+                android:textColor="@color/colorAppDark"
+                android:textSize="14sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/line2" />
+
+
+            <TextView
+                android:visibility="gone"
+                android:id="@+id/deliveryHoursLblTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/view_margin_right_or_left"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/font_bold"
+                android:text="@string/hours_of_delivery"
+                android:textColor="@color/colorAppDark"
+                android:textSize="14sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/descriptionTV" />
+
+            <TextView
+                android:visibility="gone"
+                android:id="@+id/availableNowTV"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/view_margin_right_or_left"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="16dp"
+                android:fontFamily="@font/font_regular"
+                android:text="@string/available_now"
+                android:textColor="@color/colorAppGreen"
+                android:textSize="12sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="@id/gl50"
+                app:layout_constraintTop_toBottomOf="@+id/deliveryHoursLblTV" />
+
+            <TextView
+                android:visibility="gone"
+                android:id="@+id/availableTimesTV"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/view_margin_right_or_left"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="16dp"
+                android:fontFamily="@font/font_regular"
+                android:text="@string/date"
+                android:textColor="@color/colorAppGrey"
+                android:textSize="12sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="@id/gl50"
+                app:layout_constraintTop_toBottomOf="@+id/availableNowTV" />
+
+
+            <TextView
+                android:id="@+id/workingHoursLblTV"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="24dp"
+                android:fontFamily="@font/font_bold"
+                android:text="@string/work_hours"
+                android:textColor="@color/colorAppDark"
+                android:textSize="14sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/descriptionTV" />
+
+            <TextView
+                android:visibility="gone"
+                android:id="@+id/openNowTV"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="24dp"
+                android:fontFamily="@font/font_regular"
+                android:text="@string/now_open"
+                android:textColor="@color/colorAppGreen"
+                android:textSize="12sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/workingHoursLblTV" />
+
+            <TextView
+                android:id="@+id/openTimesTV"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="24dp"
+                android:fontFamily="@font/font_regular"
+                android:text="@string/date"
+                android:textColor="@color/colorAppGreen"
+                android:textSize="14sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/openNowTV" />
+
+            <TextView
+                android:id="@+id/addressLblTV"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/view_margin_right_or_left"
+                android:layout_marginEnd="24dp"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/font_bold"
+                android:text="@string/address"
+                android:textAlignment="center"
+                android:textColor="@color/colorAppDark"
+                android:textSize="14sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/openTimesTV" />
+
+
+            <TextView
+                android:id="@+id/addressTV"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginEnd="24dp"
+                android:fontFamily="@font/font_regular"
+                android:text="@string/address2"
+                android:textColor="@color/colorAppDark"
+                android:textSize="14sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/addressLblTV" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

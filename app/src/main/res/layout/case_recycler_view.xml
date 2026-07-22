@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_marginStart="@dimen/view_margin_right_or_left"
+    android:layout_marginEnd="@dimen/view_margin_right_or_left"
+    android:layout_marginBottom="@dimen/view_margin_top"
+    android:background="@drawable/view_shape_off_white_rectangel">
+
+
+    <TextView
+        android:id="@+id/ticketNoTV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/font_regular"
+        android:text="@string/number_of_case"
+        android:textColor="@color/colorAppDark"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <TextView
+        android:id="@+id/ticketTitleTV"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp"
+        android:fontFamily="@font/font_regular"
+        android:text="@string/product_retrieval"
+        android:textColor="@color/colorAppOffDark"
+        android:textSize="14sp"
+        android:maxLines="1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ticketNoTV"
+        app:layout_constraintEnd_toStartOf="@id/ticketStatusTV"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+    <TextView
+        android:id="@+id/ticketDateTV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:fontFamily="@font/font_regular"
+        android:text="@string/date_of_case"
+        android:textColor="@color/colorAppOffDark"
+        android:textSize="12sp"
+        app:layout_constraintTop_toTopOf="@id/ticketNoTV"
+        app:layout_constraintEnd_toStartOf="@id/ticketStatusTV"/>
+
+    <TextView
+        android:id="@+id/ticketStatusTV"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/view_shape_yellow_all_2_radius"
+        android:fontFamily="@font/font_regular"
+        android:padding="16dp"
+        android:gravity="center"
+        android:text="@string/the_solution_is_underway"
+        android:textAlignment="gravity"
+        android:textColor="@color/colorAppWhite"
+        android:textSize="12sp"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

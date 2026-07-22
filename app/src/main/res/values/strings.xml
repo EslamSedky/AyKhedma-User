@@ -1,0 +1,429 @@
+<resources>
+    <string name="app_name">Ay Khedma</string>
+    <string name="default_notification_channel_id" translatable="false">fcm_default_channel</string>
+    <string name="ay_khedma_icon">ayKhedmaIcon</string>
+    <string name="enter">Login</string>
+    <string name="email">Email Address</string>
+    <string name="email_phone">Email Address or Phone</string>
+    <string name="password">Password</string>
+    <string name="new_regist">Register</string>
+    <string name="are_you_forget_password">Forgot Password?</string>
+    <string name="or">Or</string>
+    <string name="may_enter_from_here">You can register here</string>
+    <string name="google">google</string>
+    <string name="facebook">facebook</string>
+    <string name="female">Female</string>
+    <string name="male">Male</string>
+    <string name="firstName">First Name</string>
+    <string name="secondName">Last Name</string>
+    <string name="phone">Phone</string>
+    <string name="forget_password">Forgot Password</string>
+    <string name="forget_password_reseted">Email has been sent</string>
+    <string name="enter_email_here">Enter email below \n to send you new password configurations</string>
+    <string name="send">Send</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+    <string name="user_name">Username</string>
+    <string name="mail">example@mail.com</string>
+    <string name="main">Home</string>
+    <string name="shops">Stores</string>
+    <string name="favourite">Favourites</string>
+    <string name="basket">Cart</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="settings">Settings</string>
+    <string name="user_image">userImage</string>
+    <string name="open_navigation">openNavigation</string>
+    <string name="sell_now">Buy Now</string>
+    <string name="biggest_">اقوي العروض</string>
+    <string name="for_all_fish">لجميع أنواع السمك</string>
+    <string name="per">20 %</string>
+    <string name="splash_screen">Splash Screen</string>
+    <string name="change">change</string>
+    <string name="stores">Stores</string>
+    <string name="grocery">فواكة "\n" و خضروات</string>
+    <string name="bakery">مخبوزات "\n" و حلويات</string>
+    <string name="restaurant">مطاعم</string>
+    <string name="the_meat">اللحوم</string>
+    <string name="capsules">ادوية</string>
+    <string name="best_stores">افضل المتاجر</string>
+    <string name="back_green">back_green</string>
+    <string name="filter_green">filter_green</string>
+    <string name="search">Search</string>
+    <string name="delivery_time_green">delivery_time_green</string>
+    <string name="rate_yellow">rate_yellow</string>
+    <string name="carrefour">كارفور</string>
+    <string name="super_market">سوبر ماركت</string>
+    <string name="min">20min</string>
+    <string name="kher_zaman">خير زمان</string>
+    <string name="mini_market">ميني ماركت</string>
+    <string name="hyper_one">هايبر وان</string>
+    <string name="spinneys">اسبينيس</string>
+    <string name="metro_market">مترو ماركت</string>
+    <string name="alfa_market">الفا ماركت</string>
+    <string name="delivery_time">Delivery Time</string>
+    <string name="delivery_time_within">Delivery Time Within:</string>
+    <string name="delivery_time_within_next">Delivery time within the following day</string>
+    <string name="delivery_time2">Hr</string>
+    <string name="evaluation">Rating</string>
+    <string name="chose_the_city">اختار المدينة</string>
+    <string name="select_area">اختار المنطقة</string>
+    <string name="Select_the_main_section">اختار القسم الرئيسي</string>
+    <string name="select_sub_section">اختار القسم الفرعي</string>
+    <string name="like">like</string>
+    <string name="lemon">ليمون</string>
+    <string name="vegetables">خضروات</string>
+    <string name="price">39.84 LE</string>
+    <string name="price_zero" translatable="false">0 LE</string>
+    <string name="beef">لحم بقري</string>
+    <string name="meat">لحوم</string>
+    <string name="broccoli">بروكلي</string>
+    <string name="fish">سمك</string>
+    <string name="strawberries">فراولة</string>
+    <string name="Fruits">فواكة</string>
+    <string name="view_list">view_list</string>
+    <string name="info">info</string>
+    <string name="reviews">reviews</string>
+    <string name="favorite_item">favorite_item</string>
+    <string name="Add_your_rating">Add Review</string>
+    <string name="cost_of_delivery">Delivery Fees</string>
+    <string name="the_delivery_time">Delivery Time</string>
+    <string name="time">25min</string>
+    <string name="time2">15min</string>
+    <string name="processing_time">Processing Time</string>
+    <string name="text">هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ عن التركيز علىال شكل الخارجي للنص أو شكل توضع الفقرات فيالصف حة التي يقرأها</string>
+    <string name="hours_of_delivery">Delivery Hours</string>
+    <string name="hour">Hr</string>
+    <string name="minute">min</string>
+    <string name="available_now">Available Now</string>
+    <string name="not_available">Not Available</string>
+    <string name="_09_00">09:00 AM</string>
+    <string name="sign">-</string>
+    <string name="_12_00">12:00 AM</string>
+    <string name="date">Sun. - Thur.</string>
+    <string name="date2">Fri. - Sat.</string>
+    <string name="closed">Closed</string>
+    <string name="work_hours">Work Hours</string>
+    <string name="start_end_hours" translatable="false">%1$s - %2$s</string>
+    <string name="now_open">Open Now</string>
+    <string name="location">Location</string>
+    <string name="no_locations_available">No locations available</string>
+    <string name="no_categories_available">No categories available</string>
+    <string name="address">Address</string>
+    <string name="address_details">Apt. %1$s, floor %2$s, %3$s %4$s St. - %5$s</string>
+    <string name="put_your_rating">Rating</string>
+    <string name="rate">Rate</string>
+    <string name="write_your_comment">Comment</string>
+    <string name="type_your_comment_here">Write your comment here</string>
+    <string name="contact_us">Contact us</string>
+    <string name="write_your_message_here">Write your message here</string>
+    <string name="change_language">Change Language</string>
+    <string name="arabic_flag">arabic_flag</string>
+    <string name="arabic">العربية</string>
+    <string name="english_flag">english_flag</string>
+    <string name="english">English</string>
+    <string name="save">Save</string>
+    <string name="change_password">Change Password</string>
+    <string name="current_password">Current Password</string>
+    <string name="new_password">New Password</string>
+    <string name="confirm_your_new_password">Confirm Password</string>
+    <string name="the_main_address">Main Address</string>
+    <string name="home">Home</string>
+    <string name="work">Work</string>
+    <string name="country">Country</string>
+    <string name="city">City</string>
+    <string name="region">Region</string>
+    <string name="neighborhood">Neighborhood</string>
+    <string name="road">Street</string>
+    <string name="realEstate">Building</string>
+    <string name="role">Floor</string>
+    <string name="flat">Apartment</string>
+    <string name="personal_info">Profile</string>
+    <string name="upload">Upload</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="date_of_birth">Birthday</string>
+    <string name="who_are_we">Who are we</string>
+    <string name="exit">Logout</string>
+    <string name="report_a_problem">Report a problem</string>
+    <string name="regarding_shop">Regarding a store</string>
+    <string name="store_name">Store Name</string>
+    <string name="cause_of_the_problem">Reason</string>
+    <string name="write_your_problem_here">Write your problem here</string>
+    <string name="details_of_the_author">Report Details</string>
+    <string name="responsible">Responsible</string>
+    <string name="date_of_dissolution_of_the_author">Solved on</string>
+    <string name="director_of_marketing">مدير التسويق</string>
+    <string name="the_solution_is_underway">جاري الحل</string>
+    <string name="kher_zaman_market">خير زمان ماركت</string>
+    <string name="details">هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ عن التركيز علىال شكل الخارجي للنص أو شكل توضع الفقرات فيالصف حة التي يقرأها</string>
+    <string name="solve_the_problem">Solution</string>
+    <string name="details2">هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ عن التركيز علىال شكل الخارجي للنص أو شكل توضع الفقرات فيالصف حة التي يقرأها هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ عن التركيز علىال شكل الخارجي للنص أو شكل توضع الفقرات فيالصف حة التي يقرأها</string>
+    <string name="cases">Tickets</string>
+    <string name="add_new_case">Add new ticket</string>
+    <string name="add">Add</string>
+    <string name="number_of_case">25412578</string>
+    <string name="product_retrieval">استرجاع المنتج</string>
+    <string name="date_of_case">22 / 10 / 2018</string>
+    <string name="add_new_card">Add New Card</string>
+    <string name="number_of_card">Card Number</string>
+    <string name="the_password">CCV</string>
+    <string name="month">Month</string>
+    <string name="year">Year</string>
+    <string name="my_card">My Cards</string>
+    <string name="add_new_address">Add new address</string>
+    <string name="shipping_data">Shipping Info</string>
+    <string name="shipment_slot_unselect">Select shipment time please!</string>
+    <string name="shipment_slots_unavailable">No available shipment slots</string>
+    <string name="order_details">Order Details</string>
+    <string name="The_date_of_order">Order Date</string>
+    <string name="delivery_date">Delivery Date</string>
+    <string name="order_date">22 / 10 / 2018</string>
+    <string name="count">Quantity</string>
+    <string name="le">26.84 LE</string>
+    <string name="address2">العمل   شارع الزهراء المتفرع من الشارع العريش - كويدار الهرم - المحطة - الجيزة - مصر</string>
+    <string name="delivery_address">Delivery Address</string>
+    <string name="red_onions">بصل احمر</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="cash_on_delivery">Cash on Delivery</string>
+    <string name="password4">**** **** **** 2538</string>
+    <string name="final_price">Total Price</string>
+    <string name="promo_code">Promo Code</string>
+    <string name="enter_promo_code">Enter code</string>
+    <string name="must_have_product">You must have one product at least!</string>
+    <string name="_721_97_le">721.97 LE</string>
+    <string name="delivery_cost">Delivery Fees</string>
+    <string name="discount_amount">Discount Amount</string>
+    <string name="use_my_points">Use my points</string>
+    <string name="dont_have_points">You don\'t have enough points</string>
+    <string name="points">Points</string>
+    <string name="price4">50.00 LE</string>
+    <string name="my_orders">My Orders</string>
+    <string name="no_orders_available">No previous orders available</string>
+    <string name="time3">09:00 م</string>
+    <string name="salary">807.52 LE</string>
+    <string name="road2">في الطريق</string>
+    <string name="error">error</string>
+    <string name="something_wrong">An error occurred</string>
+    <string name="please_try_again">Please try again</string>
+    <string name="back_to_basket">Back to cart</string>
+    <string name="done_process_success">Process is done successfully</string>
+    <string name="thanks">Thanks for using our services</string>
+    <string name="done">done</string>
+    <string name="back_to_main">Back Home</string>
+    <string name="payment_steps">Payment Steps</string>
+    <string name="date_icon">date_icon</string>
+    <string name="setting_the_date">Choose Date</string>
+    <string name="address_icon">address_icon</string>
+    <string name="select_the_address">Choose Address</string>
+    <string name="payment_icon">payment_icon</string>
+    <string name="general_evaluation">Rating</string>
+    <string name="add_your_evaluation">Add your review</string>
+    <string name="name">Name</string>
+    <string name="time4">08:00</string>
+    <string name="quantity_up">quantity_up</string>
+    <string name="quantity_down">quantity_down</string>
+    <string name="number">1</string>
+    <string name="other_product">Similar Products</string>
+    <string name="number2">04</string>
+    <string name="delete">delete</string>
+    <string name="remove">remove</string>
+    <string name="price5">26.84 LE</string>
+    <string name="price6">721.97 LE</string>
+    <string name="money4">50.00 LE</string>
+    <string name="final_price2">Total</string>
+    <string name="price7">807.52 LE</string>
+    <string name="push">Checkout</string>
+    <string name="sort">sort</string>
+    <string name="the_earliest_delivery_date">Earliest Delivery Date</string>
+    <string name="the_earliest_delivery_date_2">Soonest delivery date</string>
+    <string name="schedule_appointments">Choose preferred time</string>
+    <string name="saturday">Saturday</string>
+    <string name="tuesday">Tuesday</string>
+    <string name="friday">Friday</string>
+    <string name="_12">12</string>
+    <string name="_04">4</string>
+    <string name="from">From</string>
+    <string name="to">To</string>
+    <string name="request_again">اذا كنت ترغب بتكرار ميعادك من فضلك اضغط هنا</string>
+    <string name="continue2">Continue</string>
+    <string name="sunday">Sunday</string>
+    <string name="monday">Monday</string>
+    <string name="thursday">Thursday</string>
+    <string name="wednesday">Wednesday</string>
+    <string name="home3">المنزل \n شارع الزهراء المتفرع من الشارع العريش الهرم - المحطة - الجيزة - مصر</string>
+    <string name="work3">العمل \n شارع الزهراء المتفرع من الشارع العريش الهرم - المحطة - الجيزة - مصر</string>
+    <string name="payment_at_receive">Cash on delivery</string>
+    <string name="payment_online">Online Payment</string>
+    <string name="sell">Checkout</string>
+    <string name="_807_52_le">807.52 LE</string>
+    <string name="request_again2">Re-Order</string>
+    <string name="cancel_order">Cancel Order</string>
+    <string name="_12_84_le">12.84 LE</string>
+    <string name="theWork">Work</string>
+    <string name="address4">شارع الزهراء المتفرع من الشارع العريش الهرم - المحطة - الجيزة - مصر</string>
+    <string name="added_to_cart">Added to cart</string>
+    <string name="cart_has_another_store">It is not possible to purchase from more than one branch in the same order</string>
+    <string name="added_to_favorites">Added to favorites</string>
+    <string name="egp">EGP</string>
+    <string name="not_available_yet">Not available yet!</string>
+
+    <!-- Validations -->
+    <string name="enter_first_name">Enter first name</string>
+    <string name="enter_valid_name">Enter valid name</string>
+    <string name="enter_last_name">Enter last name</string>
+    <string name="enter_phone_no">Enter phone no.</string>
+    <string name="enter_email">Enter email</string>
+    <string name="enter_email_phone">Enter email or phone</string>
+    <string name="enter_correct_email">Enter correct email</string>
+    <string name="enter_password">Enter password</string>
+    <string name="enter_birth_date">Enter birth date</string>
+    <string name="update_successful">Profile is updated successfully</string>
+    <string name="enter_current_pass">Enter current password</string>
+    <string name="enter_new_pass">Enter new password</string>
+    <string name="confirm_new_pass">Confirm new password</string>
+
+    <!--  Locations  -->
+    <string name="choose_city">Choose City</string>
+    <string name="choose_area">Choose Area</string>
+    <string name="choose_district">Choose District</string>
+
+    <string-array name="shop_name">
+        <item>اختار القسم الفرعي</item>
+        <item>كارفور</item>
+        <item>مترو ماركت</item>
+        <item>هايبر وان</item>
+        <item>خير زمان</item>
+    </string-array>
+
+    <string-array name="shop_sort">
+        <item>اختار القسم الفرعي</item>
+        <item>خضروات</item>
+        <item>فاكهة</item>
+        <item>البان</item>
+        <item>منظفات</item>
+    </string-array>
+
+    <string-array name="national">
+        <item>Country</item>
+        <item>مصر</item>
+        <item>السعودية</item>
+        <item>الامارات</item>
+        <item>الكويت</item>
+    </string-array>
+
+    <string-array name="city">
+        <item>City</item>
+        <item>القاهرة</item>
+        <item>اسكندريه</item>
+        <item>طنطا</item>
+        <item>الجيزة</item>
+    </string-array>
+
+    <string-array name="day">
+        <item>اختر اليوم</item>
+        <item>السبت</item>
+        <item>الاحد</item>
+        <item>الاثنين</item>
+        <item>الثلاثاء</item>
+        <item>الأربعاء</item>
+        <item>الخميس</item>
+        <item>الجمعه</item>
+    </string-array>
+
+    <string-array name="ministry">
+        <item>اختر المحافظة</item>
+        <item>القاهره</item>
+        <item>الجيزه</item>
+        <item>الاسكندريه</item>
+        <item>الغربيه</item>
+        <item>القليوبيه</item>
+        <item>الدقهليه</item>
+        <item>البحر الأحمر</item>
+    </string-array>
+
+    <string-array name="city2">
+        <item>اختر المدينه</item>
+        <item>مدينة نصر</item>
+        <item>المعادي</item>
+        <item>المهندسين</item>
+        <item>الزمالك</item>
+    </string-array>
+
+    <string-array name="place">
+        <item>Choose Region</item>
+        <item>الحي السادس</item>
+        <item>الحي السابع</item>
+        <item>الحي الثامن</item>
+        <item>الحي العاشر</item>
+    </string-array>
+
+    <string-array name="time">
+        <item>From - To</item>
+        <item>من 11 ص - الي 1 م</item>
+        <item>من 1  م - الي 3 م</item>
+        <item>من 3  م - الي 5 م</item>
+        <item>من 5  م - الي 7 م</item>
+    </string-array>
+
+    <string-array name="days">
+        <item>Choose preferred days</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="add_to_basket">Add</string>
+    <string name="again">Recurring Order?</string>
+    <string name="week">Weekly</string>
+    <string name="every_month">Monthly</string>
+    <string name="metroMarketCat">مترو ماركت ( الأقسام )</string>
+    <string name="_1">1</string>
+    <string name="choose">اختر المتجر لاستكمال عملية الشراء</string>
+    <string name="products">عدد المنتجات : 15</string>
+    <string name="delete2">×</string>
+    <string name="track_orders">Track Orders</string>
+    <string name="reg_successful">Registration is successful</string>
+    <string name="confirm">Confirm</string>
+    <string name="msg_sent">Message is sent successfully</string>
+    <string name="enter_case_title">Enter ticket title please</string>
+    <string name="enter_case_desc">Enter ticket details please</string>
+    <string name="enter_msg">Enter your message please</string>
+    <string name="no_stores_available">No stores available</string>
+    <string name="no_favorites_available">No favourite products available</string>
+    <string name="out_of_zone">Out of delivery zone</string>
+    <string name="select_address">Select a delivery address first!</string>
+    <string name="internet_error">Check internet connection please</string>
+    <string name="order">Order</string>
+    <string name="order_submitted">Order is submitted</string>
+    <string name="order_cancelled">Order is cancelled</string>
+    <string name="order_delivered">Order is delivered</string>
+    <string name="order_accepted">Order is accepted</string>
+    <string name="order_cancelled_driver">Order is cancelled from driver</string>
+    <string name="expected_delivery_time">delivery time: %1$s</string>
+    <string name="order_no">Order No. %1$d</string>
+    <string name="shipment_no">Shipment No. %1$d</string>
+    <string name="ticket_submitted">Ticket is submitted</string>
+    <string name="ok">OK</string>
+    <string name="coupon_voucher">Coupon / Voucher</string>
+    <string name="under_delivery">Under Delivery</string>
+    <string name="min_order_amount">Order must be more than %d EGP</string>
+    <string name="review_sent">Review is sent successfully</string>
+    <string name="select_location">Select Location</string>
+    <string name="enter_building_no">Enter Building No.</string>
+    <string name="enter_street">Enter Street Name</string>
+    <string name="enter_floor">Enter Floor No.</string>
+    <string name="enter_apartment">Enter Apartment No.</string>
+    <string name="set_location">Set Location</string>
+    <string name="set_location_on_map">Set location on map</string>
+    <string name="store_closed_note">Note: Store is closed now, your order will be ready for delivery the following day</string>
+    <string name="no_addresses_available">No Addresses Available</string>
+    <string name="clear_cart">Remove All</string>
+    <string name="out_of_stock">Out of Stock</string>
+
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="190dp"
+    android:layout_height="84dp"
+    android:layout_marginTop="2dp"
+    android:layout_marginStart="16dp"
+    android:background="@drawable/view_shape_off_white_rectangel">
+
+
+    <ImageView
+        android:id="@+id/imgIV"
+        android:scaleType="fitXY"
+        android:layout_width="84dp"
+        android:layout_height="84dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="2dp"
+        android:contentDescription="@string/broccoli"
+        android:src="@mipmap/red_onions" />
+
+    <TextView
+        android:id="@+id/nameTV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_toStartOf="@id/imgIV"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginTop="12dp"
+        android:fontFamily="@font/font_regular"
+        android:maxLines="2"
+        android:text="@string/broccoli"
+        android:textColor="@color/colorAppDark"
+        android:textSize="16sp" />
+
+    <TextView
+        android:visibility="gone"
+        android:id="@+id/type"
+        android:layout_width="wrap_content"
+        android:layout_height="23dp"
+        android:layout_below="@+id/nameTV"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="-1dp"
+        android:fontFamily="@font/font_regular"
+        android:text="@string/vegetables"
+        android:textColor="@color/colorAppGrey"
+        android:textSize="12sp" />
+
+
+    <TextView
+        android:id="@+id/priceTV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="12dp"
+        android:layout_marginBottom="12dp"
+        android:fontFamily="@font/font_semibold"
+        android:text="@string/_12_84_le"
+        android:textColor="@color/colorAppGreen"
+        android:textSize="14sp" />
+
+</RelativeLayout>

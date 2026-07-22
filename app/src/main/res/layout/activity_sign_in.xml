@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:focusable="true"
+    android:focusableInTouchMode="true">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/sign"
+        android:scaleType="centerCrop"
+        android:src="@drawable/cover_android"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/enterTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="45dp"
+        android:layout_marginTop="24dp"
+        android:fontFamily="@font/font_bold"
+        android:text="@string/enter"
+        android:textColor="@color/colorAppGreen"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/emailEditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:layout_marginStart="48dp"
+        android:layout_marginEnd="48dp"
+        android:background="@drawable/view_shape_grey"
+        android:fontFamily="@font/font_regular"
+        android:hint="@string/email_phone"
+        android:imeOptions="actionDone"
+        android:inputType="textEmailAddress"
+        android:textAlignment="center"
+        android:padding="12dp"
+        android:textColorHint="@color/colorAppDark"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/enterTextView" />
+
+    <EditText
+        android:id="@+id/neighborhoodEditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/view_margin_top"
+        android:layout_marginStart="48dp"
+        android:layout_marginEnd="48dp"
+        android:background="@drawable/view_shape_grey"
+        android:fontFamily="@font/font_regular"
+        android:hint="@string/password"
+        android:inputType="textPassword"
+        android:textAlignment="center"
+        android:padding="12dp"
+        android:textColorHint="@color/colorAppDark"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/emailEditText" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/newRegistButton"
+        style="?android:attr/buttonBarButtonStyle"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginStart="@dimen/view_margin_right_or_left"
+        android:layout_marginEnd="@dimen/view_margin_right_or_left"
+        android:layout_marginTop="@dimen/view_margin_top"
+        android:background="@drawable/view_shape_pink"
+        android:fontFamily="@font/font_semibold"
+        android:text="@string/new_regist"
+        android:textAlignment="center"
+        android:textColor="@color/colorAppPink"
+        android:textSize="16sp"
+        android:textAllCaps="false"
+        app:layout_constraintStart_toStartOf="@id/emailEditText"
+        app:layout_constraintEnd_toEndOf="@id/emailEditText"
+        app:layout_constraintTop_toBottomOf="@id/enterButton"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/enterButton"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginStart="@dimen/view_margin_right_or_left"
+        android:layout_marginEnd="@dimen/view_margin_right_or_left"
+        android:layout_marginTop="@dimen/view_margin_right_or_left"
+        android:background="@drawable/view_shape_pink_all"
+        android:fontFamily="@font/font_semibold"
+        android:text="@string/enter"
+        android:textAlignment="center"
+        android:textColor="@color/colorAppWhite"
+        android:textSize="16sp"
+        android:textAllCaps="false"
+        app:layout_constraintEnd_toEndOf="@id/emailEditText"
+        app:layout_constraintStart_toStartOf="@id/emailEditText"
+        app:layout_constraintTop_toBottomOf="@id/neighborhoodEditText"/>
+
+    <TextView
+        android:id="@+id/forgetPasswordTV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="?android:attr/selectableItemBackground"
+        android:clickable="true"
+        android:focusable="true"
+        android:fontFamily="@font/font_semibold"
+        android:text="@string/are_you_forget_password"
+        android:textColor="@color/colorAppDark"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/newRegistButton" />
+
+    <View
+        android:visibility="gone"
+        android:id="@+id/line1"
+        android:layout_width="140dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="@dimen/view_margin_right_or_left"
+        android:background="@color/colorAppDark"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/forgetPasswordTV" />
+
+    <TextView
+        android:visibility="gone"
+        android:id="@+id/mailTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="26dp"
+        android:layout_marginTop="25dp"
+        android:fontFamily="@font/font_bold"
+        android:text="@string/or"
+        android:textColor="@color/colorAppGreen"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toStartOf="@+id/line1"
+        app:layout_constraintStart_toEndOf="@+id/line2"
+        app:layout_constraintTop_toBottomOf="@+id/forgetPasswordTV" />
+
+
+    <View
+        android:visibility="gone"
+        android:id="@+id/line2"
+        android:layout_width="140dp"
+        android:layout_height="1dp"
+        android:layout_marginStart="@dimen/view_margin_right_or_left"
+        android:layout_marginTop="40dp"
+        android:background="@color/colorAppDark"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/forgetPasswordTV" />
+
+    <TextView
+        android:visibility="gone"
+        android:id="@+id/FromTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/font_semibold"
+        android:text="@string/may_enter_from_here"
+        android:textColor="@color/colorAppDark"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/mailTextView" />
+
+    <LinearLayout
+        android:visibility="gone"
+        android:id="@+id/socialLoginLL"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/FromTextView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageButton
+            android:id="@+id/facebookImageButton"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginTop="25dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginStart="12dp"
+            android:contentDescription="@string/facebook"
+            android:src="@drawable/ic_facebook_icon"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/FromTextView" />
+
+        <ImageButton
+            android:id="@+id/googleImageButton"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="25dp"
+            android:layout_marginEnd="12dp"
+            android:contentDescription="@string/google"
+            android:src="@drawable/ic_google_icon"
+            app:layout_constraintEnd_toStartOf="@+id/facebookImageButton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/FromTextView" />
+
+
+    </LinearLayout>
+
+
+    <ProgressBar
+        android:visibility="gone"
+        android:id="@+id/indicatorPB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/socialLoginLL"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

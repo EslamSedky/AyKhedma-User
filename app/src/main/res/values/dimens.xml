@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <!-- Default screen margins, per the Android Design guidelines. -->
+
+    <dimen name="view_horizontal_size">312dp</dimen>
+    <dimen name="view_vertical_size">48dp</dimen>
+    <dimen name="view_margin_right_or_left">24dp</dimen>
+    <dimen name="view_margin_top">12dp</dimen>
+
+
+    <dimen name="image_button_width_or_height">24dp</dimen>
+
+
+
+</resources>

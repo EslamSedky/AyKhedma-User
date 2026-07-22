@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    tools:context="com.aykhedma.view.settings.PersonalInfoActivity">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/gl50"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.5"/>
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/personalInfoPageToolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@android:color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageButton
+                android:id="@+id/backImageButton"
+                android:layout_width="@dimen/image_button_width_or_height"
+                android:layout_height="@dimen/image_button_width_or_height"
+                android:background="@color/colorAppWhite"
+                android:contentDescription="@string/back_green"
+                android:src="@drawable/ic_back_green"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:fontFamily="@font/font_bold"
+                android:text="@string/personal_info"
+                android:textColor="@color/colorAppGreen"
+                android:textSize="18sp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@id/backImageButton"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </androidx.appcompat.widget.Toolbar>
+
+
+    <View
+        android:id="@+id/view_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/colorAppGrey"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/personalInfoPageToolbar" />
+
+
+    <ImageView
+        android:id="@+id/userImageView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/user_image_shape"
+        android:scaleType="centerCrop"
+        android:contentDescription="@string/user_image"
+        android:src="@mipmap/avatar"
+        app:layout_constraintWidth_percent="0.25"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintStart_toStartOf="@id/maleButton"
+        app:layout_constraintEnd_toEndOf="@id/maleButton"
+        app:layout_constraintTop_toBottomOf="@+id/view_toolbar" />
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/uploadBtn"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/view_shape_pink_all"
+        android:drawableEnd="@drawable/ic_add_white"
+        android:fontFamily="@font/font_semibold"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:text="@string/upload"
+        android:textColor="@color/colorAppWhite"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="@id/femaleButton"
+        app:layout_constraintStart_toStartOf="@id/femaleButton"
+        app:layout_constraintTop_toTopOf="@id/userImageView"
+        app:layout_constraintBottom_toBottomOf="@id/userImageView"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/maleButton"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:background="@drawable/view_shape_grey"
+        android:button="@drawable/view_shape_grey"
+        android:drawableStart="@drawable/ic_picked_green"
+        android:fontFamily="@font/font_semibold"
+        android:paddingStart="16dp"
+        android:paddingLeft="16dp"
+        android:paddingEnd="16dp"
+        android:paddingRight="16dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="48dp"
+        android:layout_marginEnd="8dp"
+        android:text="@string/male"
+        android:textAlignment="center"
+        android:textColor="@color/colorAppGreen"
+        android:textSize="16sp"
+        android:textAllCaps="false"
+        app:layout_constraintTop_toBottomOf="@id/userImageView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/gl50"/>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/femaleButton"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:background="@drawable/view_shape_grey"
+        android:button="@drawable/view_shape_grey"
+        android:drawableStart="@drawable/ic_unpicked_dim"
+        android:fontFamily="@font/font_semibold"
+        android:paddingStart="16dp"
+        android:paddingLeft="16dp"
+        android:paddingEnd="16dp"
+        android:paddingRight="16dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="48dp"
+        android:layout_marginStart="8dp"
+        android:text="@string/female"
+        android:textAlignment="center"
+        android:textColor="@color/colorAppGrey"
+        android:textSize="16sp"
+        android:textAllCaps="false"
+        app:layout_constraintTop_toBottomOf="@id/userImageView"
+        app:layout_constraintStart_toStartOf="@id/gl50"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <EditText
+        android:id="@+id/firstNameET"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/view_shape_grey"
+        android:fontFamily="@font/font_regular"
+        android:hint="@string/first_name"
+        android:inputType="text"
+        android:padding="12dp"
+        android:textColorHint="@color/colorAppDark"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/maleButton"
+        app:layout_constraintEnd_toEndOf="@id/maleButton"
+        app:layout_constraintTop_toBottomOf="@+id/maleButton" />
+
+
+    <EditText
+        android:id="@+id/lastNameET"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/view_shape_grey"
+        android:fontFamily="@font/font_regular"
+        android:hint="@string/last_name"
+        android:inputType="text"
+        android:padding="12dp"
+        android:textColorHint="@color/colorAppDark"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/femaleButton"
+        app:layout_constraintStart_toStartOf="@id/femaleButton"
+        app:layout_constraintTop_toBottomOf="@+id/femaleButton" />
+
+
+    <EditText
+        android:id="@+id/phoneET"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="@dimen/view_margin_top"
+        android:background="@drawable/view_shape_grey"
+        android:fontFamily="@font/font_regular"
+        android:hint="@string/phone"
+        android:inputType="phone"
+        android:padding="12dp"
+        android:textColorHint="@color/colorAppOffDark"
+        android:textSize="14sp"
+        android:textAlignment="viewStart"
+        android:maxLength="11"
+        app:layout_constraintEnd_toEndOf="@id/femaleButton"
+        app:layout_constraintStart_toStartOf="@id/maleButton"
+        app:layout_constraintTop_toBottomOf="@+id/firstNameET" />
+
+    <EditText
+        android:id="@+id/emailET"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="@dimen/view_margin_top"
+        android:background="@drawable/view_shape_grey"
+        android:fontFamily="@font/font_regular"
+        android:hint="@string/email"
+        android:inputType="textEmailAddress"
+        android:padding="12dp"
+        android:textColorHint="@color/colorAppOffDark"
+        android:textSize="14sp"
+        android:textAlignment="viewStart"
+        app:layout_constraintEnd_toEndOf="@id/femaleButton"
+        app:layout_constraintStart_toStartOf="@id/maleButton"
+        app:layout_constraintTop_toBottomOf="@+id/firstNameET" />
+
+
+    <EditText
+        android:id="@+id/birthdateET"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="@dimen/view_margin_top"
+        android:background="@drawable/view_shape_grey"
+        android:fontFamily="@font/font_regular"
+        android:hint="@string/date_of_birth"
+        android:inputType="date"
+        android:padding="12dp"
+        android:textColorHint="@color/colorAppOffDark"
+        android:textSize="14sp"
+        android:clickable="true"
+        android:focusable="false"
+        app:layout_constraintEnd_toEndOf="@id/femaleButton"
+        app:layout_constraintStart_toStartOf="@id/maleButton"
+        app:layout_constraintTop_toBottomOf="@+id/phoneET" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/saveButton"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/view_vertical_size"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="@dimen/view_margin_right_or_left"
+        android:layout_marginEnd="@dimen/view_margin_right_or_left"
+        android:background="@drawable/view_shape_pink_all"
+        android:fontFamily="@font/font_semibold"
+        android:text="@string/save"
+        android:textAlignment="center"
+        android:textColor="@color/colorAppWhite"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="@id/femaleButton"
+        app:layout_constraintStart_toStartOf="@id/maleButton"
+        app:layout_constraintTop_toBottomOf="@+id/birthdateET" />
+
+
+    <ProgressBar
+        android:visibility="gone"
+        android:id="@+id/indicatorPB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/saveButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

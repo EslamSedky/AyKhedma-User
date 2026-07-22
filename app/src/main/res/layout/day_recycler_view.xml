@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="50dp"
+    android:layout_height="30dp"
+    android:layout_marginTop="2dp"
+    android:layout_marginStart="12dp"
+    android:layout_marginEnd="8dp"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/view_shape_green_all">
+
+
+   <TextView
+       android:id="@+id/dayTV"
+       android:layout_width="25dp"
+       android:layout_height="30dp"
+       android:layout_alignParentStart="true"
+       android:layout_alignParentTop="true"
+       android:layout_alignParentBottom="true"
+       android:layout_marginStart="0dp"
+       android:layout_marginBottom="0dp"
+       android:paddingStart="2dp"
+       android:paddingEnd="2dp"
+       android:text="@string/_1"
+       android:gravity="center"
+       android:textColor="@color/colorAppWhite" />
+
+   <TextView
+       android:layout_width="25dp"
+       android:layout_height="30dp"
+       android:layout_alignParentTop="true"
+       android:layout_alignParentEnd="true"
+       android:layout_alignParentBottom="true"
+       android:layout_toEndOf="@+id/dayTV"
+       android:text="@string/delete2"
+       android:gravity="center"
+       android:textColor="@color/colorAppWhite" />
+
+</RelativeLayout>
