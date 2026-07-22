@@ -246,7 +246,6 @@
 
             <androidx.appcompat.widget.AppCompatButton
                 android:id="@+id/newRegistButton"
-                style="?android:attr/buttonBarButtonStyle"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_marginStart="16dp"
