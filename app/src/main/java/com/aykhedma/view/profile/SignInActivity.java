@@ -121,12 +121,8 @@ public class SignInActivity extends AppCompatActivity implements View.OnClickLis
 
         postRequestBuilder
                 .addHeaders("Accept-Language", LocaleHelper.getPersistedLocale(this))
-                .addBodyParameter("client_id", API.CLIENT_ID)
-                .addBodyParameter("client_secret", API.CLIENT_SECRET)
-                .addBodyParameter("username", username)
+                .addBodyParameter("email", username)
                 .addBodyParameter("password", password)
-                .addBodyParameter("grant_type", "password")
-                .addBodyParameter("scope", "*")
                 .setPriority(Priority.HIGH)
                 .setTag("login")
                 .build()
@@ -138,8 +134,18 @@ public class SignInActivity extends AppCompatActivity implements View.OnClickLis
 
                             if (response.has("access_token")) {
                                 editor.putString("token", response.getString("access_token"));
-                                editor.putString("refresh_token", response.getString("refresh_token"));
                                 editor.putBoolean("login", true);
+
+                                if (response.has("user")) {
+                                    JSONObject userObj = response.getJSONObject("user");
+                                    editor.putInt("user_id", userObj.optInt("id"));
+                                    editor.putString("first_name", userObj.optString("first_name"));
+                                    editor.putString("last_name", userObj.optString("last_name"));
+                                    editor.putString("email", userObj.optString("email"));
+                                    editor.putString("phone", userObj.optString("phone"));
+                                    editor.putString("image", userObj.optString("image"));
+                                }
+
                                 editor.apply();
 
                                 if (getIntent().hasExtra("source") && getIntent().getStringExtra("source").equals("cart")) {

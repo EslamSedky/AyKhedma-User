@@ -10,7 +10,7 @@ public class API {
     private static String API = SERVER + "api/v1/";
 
     public static String GENERATE_TOKEN = SERVER + "oauth/token";
-    public static String LOGIN = GENERATE_TOKEN;
+    public static String LOGIN = API + "login";
     public static String REGISTER = API + "register";
     private static String PROFILE = API + "user/";
     public static String PROFILE_INFO = PROFILE + "profile";

@@ -68,8 +68,15 @@ public class PaymentDateActivity extends AppCompatActivity implements View.OnCli
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_payment_date);
 
-        if (getIntent().hasExtra("order"))
+        if (getIntent().hasExtra("order")) {
+            Log.d("order", "Yes Has Extra");
             order = getIntent().getParcelableExtra("order");
+        }
+
+        if (order == null || order.getStore() == null) {
+            finish();
+            return;
+        }
 
         backImageButton = findViewById(R.id.backImageButton);
         backImageButton.setOnClickListener(this);
@@ -131,15 +138,25 @@ public class PaymentDateActivity extends AppCompatActivity implements View.OnCli
             String currentDateStr = Utils.timeFormat.format(currentDate);
 
             try {
-                currentDate = Utils.timeFormat.parse(currentDateStr);
-                Date storeStartDate = Utils.timeFormat.parse(order.getStore().getStartHours());
-                Date storeEndDate = Utils.timeFormat.parse(order.getStore().getEndHours());
+                if (currentDateStr != null) {
+                    currentDate = Utils.timeFormat.parse(currentDateStr);
+                }
 
-                if (currentDate.after(storeStartDate) && currentDate.before(storeEndDate)) {
-                    timeNoteTV.setVisibility(View.GONE);
+                String startHours = order.getStore().getStartHours();
+                String endHours = order.getStore().getEndHours();
+
+                if (startHours != null && endHours != null) {
+                    Date storeStartDate = Utils.timeFormat.parse(startHours);
+                    Date storeEndDate = Utils.timeFormat.parse(endHours);
+
+                    if (currentDate.after(storeStartDate) && currentDate.before(storeEndDate)) {
+                        timeNoteTV.setVisibility(View.GONE);
+                    } else {
+                        timeNoteTV.setVisibility(View.VISIBLE);
+                        nowRadioButton.setText(R.string.delivery_time_within_next);
+                    }
                 } else {
-                    timeNoteTV.setVisibility(View.VISIBLE);
-                    nowRadioButton.setText(R.string.delivery_time_within_next);
+                    timeNoteTV.setVisibility(View.GONE);
                 }
             } catch (ParseException e) {
                 e.printStackTrace();
