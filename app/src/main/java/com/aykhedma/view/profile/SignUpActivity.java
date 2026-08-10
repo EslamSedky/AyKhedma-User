@@ -5,26 +5,24 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.preference.PreferenceManager;
-import androidx.appcompat.app.AppCompatActivity;
 import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 import android.widget.DatePicker;
 import android.widget.EditText;
 import android.widget.ProgressBar;
-import android.widget.Toast;
+
+import androidx.appcompat.app.AppCompatActivity;
 
 import com.androidnetworking.AndroidNetworking;
 import com.androidnetworking.common.ANRequest;
 import com.androidnetworking.common.Priority;
 import com.androidnetworking.error.ANError;
-import com.androidnetworking.interfaces.JSONObjectRequestListener;
 import com.androidnetworking.interfaces.OkHttpResponseAndJSONArrayRequestListener;
-import com.aykhedma.helper.LocaleHelper;
 import com.aykhedma.R;
 import com.aykhedma.api.API;
+import com.aykhedma.helper.LocaleHelper;
 import com.aykhedma.helper.Utils;
-import com.aykhedma.view.settings.PersonalInfoActivity;
 
 import org.json.JSONArray;
 import org.json.JSONException;
@@ -38,7 +36,7 @@ import okhttp3.Response;
 
 public class SignUpActivity extends AppCompatActivity implements View.OnClickListener {
 
-    private Button enterButton, newRegistButton , femaleButton, maleButton;
+    private Button enterButton, newRegistButton, femaleButton, maleButton;
     EditText firstNameET, lastNameET, mobileET, emailET, passwordET, birthDateET;
     ProgressBar indicatorPB;
 
@@ -130,24 +128,21 @@ public class SignUpActivity extends AppCompatActivity implements View.OnClickLis
 
         if (v == newRegistButton) {
             generateToken();
-        }
-        else if (v == enterButton) {
+        } else if (v == enterButton) {
             finish();
-        }
-        else if (v == femaleButton) {
+        } else if (v == femaleButton) {
             femaleButton.setCompoundDrawablesRelativeWithIntrinsicBounds(getResources().getDrawable(R.drawable.ic_picked_green)
-                    ,null,null,null);
+                    , null, null, null);
             maleButton.setCompoundDrawablesRelativeWithIntrinsicBounds(getResources().getDrawable(R.drawable.ic_unpicked_dim)
-                    ,null,null,null);
+                    , null, null, null);
             femaleButton.setTextColor(getResources().getColor(R.color.colorAppGreen));
             maleButton.setTextColor(getResources().getColor(R.color.colorAppGrey));
             gender = 2;
-        }
-        else if (v == maleButton) {
+        } else if (v == maleButton) {
             maleButton.setCompoundDrawablesRelativeWithIntrinsicBounds(getResources().getDrawable(R.drawable.ic_picked_green)
-                    ,null,null,null);
+                    , null, null, null);
             femaleButton.setCompoundDrawablesRelativeWithIntrinsicBounds(getResources().getDrawable(R.drawable.ic_unpicked_dim)
-                    ,null,null,null);
+                    , null, null, null);
             maleButton.setTextColor(getResources().getColor(R.color.colorAppGreen));
             femaleButton.setTextColor(getResources().getColor(R.color.colorAppGrey));
             gender = 1;
@@ -213,19 +208,15 @@ public class SignUpActivity extends AppCompatActivity implements View.OnClickLis
 
                         try {
                             JSONObject errObj = new JSONObject(anError.getErrorBody()).getJSONObject("errors");
-                            if (errObj.has("password")){
+                            if (errObj.has("password")) {
                                 err = errObj.getJSONArray("password").getString(0);
-                            }
-                            else if (errObj.has("email")){
+                            } else if (errObj.has("email")) {
                                 err = errObj.getJSONArray("email").getString(0);
-                            }
-                            else if (errObj.has("first_name")){
+                            } else if (errObj.has("first_name")) {
                                 err = errObj.getJSONArray("first_name").getString(0);
-                            }
-                            else if (errObj.has("last_name")){
+                            } else if (errObj.has("last_name")) {
                                 err = errObj.getJSONArray("last_name").getString(0);
-                            }
-                            else if (errObj.has("phone")){
+                            } else if (errObj.has("phone")) {
                                 err = errObj.getJSONArray("phone").getString(0);
                             }
 
@@ -245,51 +236,15 @@ public class SignUpActivity extends AppCompatActivity implements View.OnClickLis
         if (!validateData())
             return;
 
-        ANRequest.PostRequestBuilder postRequestBuilder = AndroidNetworking.post(API.GENERATE_TOKEN);
+        signup();
 
-        postRequestBuilder
-                .addBodyParameter("client_id", API.CLIENT_ID)
-                .addBodyParameter("client_secret", API.CLIENT_SECRET)
-                .addBodyParameter("grant_type", "client_credentials")
-                .addBodyParameter("scope", "*")
-                .setPriority(Priority.IMMEDIATE)
-                .build()
-                .getAsJSONObject(new JSONObjectRequestListener() {
-                    @Override
-                    public void onResponse(JSONObject response) {
-                        try {
-                            Log.d("resToken", response.toString());
-
-                            if (response.has("access_token")) {
-
-                                token = response.getString("access_token");
-                                editor.putString("token", token);
-                                editor.apply();
-                                signup();
-
-                            }
-                        } catch (JSONException e) {
-                            e.printStackTrace();
-                        }
-                    }
-
-                    @Override
-                    public void onError(ANError anError) {
-
-                        Log.d("genTokErr", anError.getErrorBody());
-
-                        Utils.showToast(getBaseContext(), getString(R.string.something_wrong));
-
-                        lockView(false);
-                    }
-                });
     }
 
     private boolean validateData() {
 
         lockView(true);
 
-        if (!Utils.isNetworkConnected(this)){
+        if (!Utils.isNetworkConnected(this)) {
             Utils.showToast(getBaseContext(), getString(R.string.internet_error));
             lockView(false);
             return false;

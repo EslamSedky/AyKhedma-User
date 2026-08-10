@@ -13,7 +13,7 @@
       "attributes": [],
       "versionCode": 5,
       "versionName": "1.0.4",
-      "outputFile": "AyKhedma-20Jul-release.apk"
+      "outputFile": "AyKhedma-10Aug-release.apk"
     }
   ],
   "elementType": "File",
@@ -22,14 +22,14 @@
       "minApi": 28,
       "maxApi": 30,
       "baselineProfiles": [
-        "baselineProfiles/1/AyKhedma-20Jul-release.dm"
+        "baselineProfiles/1/AyKhedma-10Aug-release.dm"
       ]
     },
     {
       "minApi": 31,
       "maxApi": 2147483647,
       "baselineProfiles": [
-        "baselineProfiles/0/AyKhedma-20Jul-release.dm"
+        "baselineProfiles/0/AyKhedma-10Aug-release.dm"
       ]
     }
   ],
